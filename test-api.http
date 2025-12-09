@@ -1,0 +1,33 @@
+## Get all parking slots
+GET http://localhost:3000/api/slots
+
+###
+### Park a vehicle
+POST http://localhost:3000/api/park
+Content-Type: application/json
+
+{
+  "vehicleNumber": "B1234XYZ",
+  "vehicleType": "car"
+}
+
+###
+### Get ticket info
+GET http://localhost:3000/api/ticket/1
+
+###
+### Exit parking
+POST http://localhost:3000/api/exit
+Content-Type: application/json
+
+{
+  "ticketId": 1
+}
+
+###
+### Get parking history
+GET http://localhost:3000/api/history
+
+###
+### Get active parkings
+GET http://localhost:3000/api/active
